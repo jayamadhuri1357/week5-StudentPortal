@@ -1,0 +1,76 @@
+<h2>Add Student</h2>
+
+<form (ngSubmit)="addStudent()" #studentForm="ngForm">
+
+  <p>
+    <input
+      type="number"
+      placeholder="Student ID"
+      [(ngModel)]="student.id"
+      name="id"
+      required
+      #id="ngModel">
+
+    @if(id.invalid && id.touched){
+      <small style="color:red">
+        Student ID is required
+      </small>
+    }
+  </p>
+
+  <p>
+    <input
+      type="text"
+      placeholder="Student Name"
+      [(ngModel)]="student.name"
+      name="name"
+      required
+      #name="ngModel">
+
+    @if(name.invalid && name.touched){
+      <small style="color:red">
+        Name is required
+      </small>
+    }
+  </p>
+
+  <p>
+    <input
+      type="email"
+      placeholder="Email"
+      [(ngModel)]="student.email"
+      name="email"
+      required
+      email
+      #email="ngModel">
+
+    @if(email.invalid && email.touched){
+      <small style="color:red">
+        Enter a valid email
+      </small>
+    }
+  </p>
+
+  <p>
+    <input
+      type="text"
+      placeholder="Course"
+      [(ngModel)]="student.course"
+      name="course"
+      required
+      #course="ngModel">
+
+    @if(course.invalid && course.touched){
+      <small style="color:red">
+        Course is required
+      </small>
+    }
+  </p>
+
+  <button
+    type="submit"
+    [disabled]="studentForm.invalid">
+    Add Student
+  </button>
+
+</form>

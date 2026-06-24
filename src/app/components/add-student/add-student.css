@@ -1,0 +1,32 @@
+h2 {
+  color: #1976d2;
+}
+
+form {
+  width: 350px;
+}
+
+input {
+  width: 100%;
+  padding: 10px;
+  margin-top: 5px;
+  margin-bottom: 5px;
+}
+
+button {
+  background-color: #1976d2;
+  color: white;
+  border: none;
+  padding: 10px;
+  cursor: pointer;
+}
+
+button:disabled {
+  background-color: gray;
+  cursor: not-allowed;
+}
+
+small {
+  display: block;
+  margin-top: 2px;
+}
